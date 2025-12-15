@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details - Frontend Development</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/main.js" type="module"></script>
+  <header>
+    <h1>Online IT Courses Catalog</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="course-details.html">Course Details</a></li>
+        <li><a href="enrollment.html">Enrollment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>Frontend Development</h2>
+      <picture>
+        <source srcset="images/frontend-large.jpg" media="(min-width: 800px)">
+        <img src="images/frontend-small.jpg" alt="Web design workspace">
+      </picture>
+      <p>Learn HTML, CSS, and JavaScript to create modern, responsive websites.</p>
+      <p><strong>Instructor:</strong> Jane Doe</p>
+      <p><strong>Duration:</strong> 6 weeks</p>
+    </article>
+
+    <section>
+      <h3>Reviews</h3>
+      <article>
+        <h4>Great Course!</h4>
+        <p>⭐⭐⭐⭐⭐ - “Very informative and well structured.” – Alex</p>
+      </article>
+      <article>
+        <h4>Highly Recommend</h4>
+        <p>⭐⭐⭐⭐ - “Helped me get my first web dev job.” – Maria</p>
+      </article>
+    </section>
+
+    <aside>
+      <a href="enrollment.html" class="button" aria-label="Enroll in Frontend Development">Enroll Now</a>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Online IT Courses Catalog</p>
+  </footer>
+</body>
+</html>

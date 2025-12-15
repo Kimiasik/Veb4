@@ -1,0 +1,55 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "Frontend Development",
+      "instructor": "Jane Doe",
+      "category": "Web Development",
+      "rating": 4.8
+    },
+    {
+      "id": "2",
+      "title": "Data Analysis with Python",
+      "instructor": "John Smith",
+      "category": "Data Science",
+      "rating": 4.7
+    },
+    {
+      "id": "3",
+      "title": "Cloud Fundamentals",
+      "instructor": "Alice Brown",
+      "category": "Cloud Computing",
+      "rating": 4.5
+    },
+    {
+      "id": "4",
+      "title": "Cybersecurity Basics",
+      "instructor": "Bob White",
+      "category": "Cybersecurity",
+      "rating": 4.9
+    },
+    {
+      "id": "5",
+      "title": "React Advanced",
+      "instructor": "Jane Doe",
+      "category": "Web Development",
+      "rating": 4.9
+    },
+    {
+      "id": "6",
+      "title": "Machine Learning",
+      "instructor": "John Smith",
+      "category": "Data Science",
+      "rating": 4.6
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "e3e5",
+      "name": "Maks",
+      "email": "assffg@gmail.com",
+      "course": "Data Analysis with Python",
+      "newsletter": false
+    }
+  ]
+}

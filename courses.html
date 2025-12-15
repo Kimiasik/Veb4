@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - Online IT Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/main.js" type="module"></script>
+  <header>
+    <h1>Online IT Courses Catalog</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="course-details.html">Course Details</a></li>
+        <li><a href="enrollment.html">Enrollment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Available Courses</h2>
+    <section class="filters-container" style="margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+  <input type="text" id="search-input" placeholder="Search courses..." style="padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+  
+  <select id="category-filter" style="padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+    <option value="">All Categories</option>
+    <option value="Web Development">Web Development</option>
+    <option value="Data Science">Data Science</option>
+    <option value="Cloud Computing">Cloud Computing</option>
+  </select>
+
+  <select id="sort-select" style="padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+    <option value="">No Sorting</option>
+    <option value="rating_desc">Highest Rated</option>
+    <option value="rating_asc">Lowest Rated</option>
+  </select>
+</section>
+    <table>
+      <thead>
+        <tr>    
+          <th>Course</th>
+          <th>Instructor</th>
+          <th>Category</th>
+          <th>Rating</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="course-details.html">Frontend Development</a></td>
+          <td>Jane Doe</td>
+          <td>Web Development</td>
+          <td>4.8 ★</td>
+        </tr>
+        <tr>
+          <td><a href="course-details.html">Data Analysis with Python</a></td>
+          <td>John Smith</td>
+          <td>Data Science</td>
+          <td>4.7 ★</td>
+        </tr>
+      </tbody>
+    </table>
+    <div id="pagination-controls" style="margin-top: 20px; display: flex; gap: 5px; justify-content: center;"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Online IT Courses Catalog</p>
+  </footer>
+</body>
+</html>
